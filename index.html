@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apellidos de los habitantes de Barcelona</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Apellidos de los habitantes de Barcelona</h1>
+        <p>Datos abiertos del Ayuntamiento de Barcelona</p>
+    </header>
+
+    <div class="info">
+        <span id="total"></span>
+    </div>
+
+    <table id="tabla">
+        <thead>
+            <tr>
+                <th>Fecha referencia</th>
+                <th>Apellido</th>
+                <th>Número personas</th>
+            </tr>
+        </thead>
+        <tbody id="cuerpo"></tbody>
+    </table>
+
+    <script src="fetch.js"></script>
+</body>
+
+</html>
